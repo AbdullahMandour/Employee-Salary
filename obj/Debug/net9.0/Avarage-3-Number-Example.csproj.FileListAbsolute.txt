@@ -1,0 +1,14 @@
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\obj\Debug\net9.0\Avarage-3-Number-Example.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\obj\Debug\net9.0\Avarage-3-Number-Example.AssemblyInfoInputs.cache
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\obj\Debug\net9.0\Avarage-3-Number-Example.AssemblyInfo.cs
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\obj\Debug\net9.0\Avarage-3-Number-Example.csproj.CoreCompileInputs.cache
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\bin\Debug\net9.0\Avarage-3-Number-Example.exe
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\bin\Debug\net9.0\Avarage-3-Number-Example.deps.json
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\bin\Debug\net9.0\Avarage-3-Number-Example.runtimeconfig.json
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\bin\Debug\net9.0\Avarage-3-Number-Example.dll
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\bin\Debug\net9.0\Avarage-3-Number-Example.pdb
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\obj\Debug\net9.0\Avarage-3-Number-Example.dll
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\obj\Debug\net9.0\refint\Avarage-3-Number-Example.dll
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\obj\Debug\net9.0\Avarage-3-Number-Example.pdb
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\obj\Debug\net9.0\Avarage-3-Number-Example.genruntimeconfig.cache
+C:\Users\Meta Store\source\repos\Avarage-3-Number-Example\Avarage-3-Number-Example\obj\Debug\net9.0\ref\Avarage-3-Number-Example.dll
